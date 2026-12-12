@@ -2,6 +2,10 @@
 
 This repository contains starter code and instructions for xv6 labs.
 
+### Important Note
+
+Don't clone this repo. Use template to make your own private repo to keep your changes on a remote repository.
+
 ## Repository branches
 
 | Branch | Contents |
