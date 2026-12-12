@@ -1,0 +1,34 @@
+# Match the lab branches so build files stay hidden after switching to main.
+*~
+_*
+*.o
+*.d
+*.asm
+*.sym
+*.img
+vectors.S
+bootblock
+entryother
+initcode
+initcode.out
+kernelmemfs
+mkfs/mkfs
+kernel/kernel
+user/usys.S
+.gdbinit
+*.zip
+xv6.out*
+.vagrant/
+submissions/
+ph
+barrier
+/lab-*.json
+.DS_Store
+*.dSYM
+*.pcap
+TAGS
+/fs.img.bk
+
+# Python caches created by the graders.
+__pycache__/
+*.py[cod]
